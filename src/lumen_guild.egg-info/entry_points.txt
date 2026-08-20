@@ -1,2 +1,0 @@
-[console_scripts]
-lumenguild = lumen_guild.__main__:main

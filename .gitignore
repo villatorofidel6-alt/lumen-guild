@@ -17,6 +17,7 @@ htmlcov/
 .ruff_cache/
 .venv/
 venv/
+*.egg-info/
 
 # Editor and operating system files
 .DS_Store
@@ -25,4 +26,3 @@ venv/
 
 # Internal planning files must never be published
 todo.md
-

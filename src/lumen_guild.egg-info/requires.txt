@@ -1,7 +1,0 @@
-discord.py<3.0,>=2.4
-python-dotenv<2.0,>=1.0
-
-[dev]
-pytest<9.0,>=8.0
-pytest-asyncio<1.0,>=0.24
-ruff<1.0,>=0.8
