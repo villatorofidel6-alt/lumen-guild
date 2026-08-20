@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: lumen-guild
+Version: 0.1.0
+Summary: A visual, extensible multipurpose Discord bot by Lumen AI.
+Author-email: Lumen AI <opensource@lumennai.dev>
+License: MIT
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: discord.py<3.0,>=2.4
+Requires-Dist: python-dotenv<2.0,>=1.0
+Provides-Extra: dev
+Requires-Dist: pytest<9.0,>=8.0; extra == "dev"
+Requires-Dist: pytest-asyncio<1.0,>=0.24; extra == "dev"
+Requires-Dist: ruff<1.0,>=0.8; extra == "dev"

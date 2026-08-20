@@ -1,0 +1,28 @@
+# Runtime and secrets
+.env
+.env.*
+!.env.example
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Editor and operating system files
+.DS_Store
+.idea/
+.vscode/
+
+# Internal planning files must never be published
+todo.md
+
